@@ -14,4 +14,5 @@ GET
 ```
 
 #### 備考
-/loginComplete?key=xxxxxxx
+コールバックが正常終了したら下記にリダイレクトさせる
+- /loginComplete?key=xxxxxxx
