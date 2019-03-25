@@ -6,7 +6,7 @@ endpoint:/question
 {
   "question": "好きな色は？",
   "answer": "水色",
-  "nextUserId": 123123123123
+  "nextUserId": xxxxxxxxxxxxxxxx
 }
 ```
 
@@ -19,7 +19,7 @@ endpoint:/question
       "id": 1,
       "text": "好きな色は？",
       "imgPath": "img/1.png",
-      "createdUserId": 107317621,
+      "createdUserId": xxxxxxxxxxxxxxxx,
       "createdAt": "2019-03-25T17:34:52+09:00"
     },
     "answers": [
@@ -27,13 +27,13 @@ endpoint:/question
         "answer": {
           "id": 1,
           "questionId": 1,
-          "answerUserId": 107317621,
+          "answerUserId": xxxxxxxxxxxxxxxx,
           "answerNo": 1,
           "text": "水色",
           "answerFlg": true,
-          "createdUserId": 107317621,
+          "createdUserId": xxxxxxxxxxxxxxxx,
           "createdAt": "2019-03-25T17:34:52+09:00",
-          "updatedUserId": 107317621,
+          "updatedUserId": xxxxxxxxxxxxxxxx,
           "updatedAt": "2019-03-25T17:34:52+09:00"
         },
         "userData": null
