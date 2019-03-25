@@ -1,12 +1,15 @@
-method: GET<br>
-endpoint: /nextAnswerFriends/:questionId
+#### method
+GET
 
-リクエストJSON
+#### endpoint
+/nextAnswerFriends/:questionId
+
+#### リクエストJSON
 ```
 なし
 ```
 
-レスポンスJSON
+#### レスポンスJSON
 ```
 {
   "errorMsg": "",
