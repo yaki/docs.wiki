@@ -1,5 +1,5 @@
 method:POST<br>
-endpoint:/answer
+endpoint: /answer
 
 リクエストJSON
 ```
