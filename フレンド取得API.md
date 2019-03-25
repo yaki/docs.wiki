@@ -1,12 +1,15 @@
-method: GET<br>
-endpoint: /friend
+#### method
+GET
 
-リクエストJSON
+#### endpoint
+/friend
+
+#### リクエストJSON
 ```
 なし
 ```
 
-レスポンスJSON
+#### レスポンスJSON
 ```
 {
   "errorMsg": "",
