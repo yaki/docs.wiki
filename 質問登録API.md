@@ -1,7 +1,10 @@
-method:POST<br>
-endpoint:/question
+#### method
+POST
 
-リクエストJSON
+#### endpoint
+/question
+
+#### リクエストJSON
 ```
 {
   "question": "好きな色は？",
@@ -10,7 +13,7 @@ endpoint:/question
 }
 ```
 
-レスポンスJSON
+#### レスポンスJSON
 ```
 {
   "errorMsg": "",
