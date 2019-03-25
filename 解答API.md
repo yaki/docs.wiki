@@ -1,7 +1,10 @@
-method:POST<br>
-endpoint: /answer
+#### method
+POST
 
-リクエストJSON
+#### endpoint
+/answer
+
+#### リクエストJSON
 ```
 {
   "questionId": 1,
@@ -10,7 +13,7 @@ endpoint: /answer
 }
 ```
 
-レスポンスJSON
+#### レスポンスJSON
 ```
 {
   "errorMsg": "",
